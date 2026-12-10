@@ -21,6 +21,8 @@ Currently, I'm learning C# and .NET, exploring Backend Development, and building
 ![Data_Structures](https://img.shields.io/badge/Data_Structures-38665E?style=for-the-badge)
 ![Algorithms](https://img.shields.io/badge/Algorithms-685437?style=for-the-badge)
 ![Problem_Solving](https://img.shields.io/badge/Problem_Solving-554B70?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-8B4545?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-303030?style=for-the-badge&logo=github&logoColor=white)
 ## Currently Learning
 
 - C# and its core concepts.
